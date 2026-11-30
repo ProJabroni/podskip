@@ -5,21 +5,14 @@
  "done": 0,
  "queue": 2,
  "error": null,
- "at": 1795997776,
+ "at": 1795997779,
  "finished": 1795974945,
- "stage": "downloading",
- "progress": null,
+ "stage": "transcribing",
+ "progress": 0.0,
  "queue_ids": [
   "01be6317c07a002b"
  ],
  "log": [
-  {
-   "ev": "finish",
-   "done": 0,
-   "failed": 0,
-   "left": 0,
-   "at": 1795634215
-  },
   {
    "ev": "start",
    "why": "schedule",
@@ -428,6 +421,13 @@
    "queue": 2,
    "problems": 0,
    "at": 1795997774
+  },
+  {
+   "ev": "downloaded",
+   "id": "3c8c7fc3b46ff718",
+   "mb": 385.9,
+   "took": 3,
+   "at": 1795997779
   }
  ],
  "runs": [
@@ -502,10 +502,10 @@
    "left": 0
   }
  ],
- "stage_at": 1795997776,
+ "stage_at": 1795997779,
  "ep_started": 1795997776,
- "got": 0,
- "total": 0,
+ "got": 385868347,
+ "total": 385868347,
  "audio": 19354,
  "speed": null
 }
