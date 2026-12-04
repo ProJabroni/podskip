@@ -1,38 +1,23 @@
 {
  "state": "running",
- "started": 1796318339,
- "current": "3c8c7fc3b46ff718",
+ "started": 1796377280,
+ "current": null,
  "done": 0,
  "queue": 6,
  "error": null,
- "at": 1796318349,
+ "at": 1796377282,
  "finished": 1795974945,
- "stage": "transcribing",
- "progress": 0.0,
+ "stage": null,
+ "progress": null,
  "queue_ids": [
-  "38170474e889f7cd",
+  "3c8c7fc3b46ff718",
+  "8eee403e44b7513f",
   "31b6df4b36b249c7",
   "0a5834389a05dac0",
   "2c213b51d080b959",
-  "0ff8e7f479fcbe81"
+  "ec3e418df3c11fed"
  ],
  "log": [
-  {
-   "ev": "transcribed",
-   "id": "6569ee6b02e0728b",
-   "dur": 533,
-   "took": 19,
-   "lines": 79,
-   "at": 1795712109
-  },
-  {
-   "ev": "ads",
-   "id": "6569ee6b02e0728b",
-   "n": 0,
-   "sec": 0,
-   "det": "gemini",
-   "at": 1795712113
-  },
   {
    "ev": "finish",
    "done": 1,
@@ -420,6 +405,18 @@
    "mb": 385.9,
    "took": 3,
    "at": 1796318349
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1796377280
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 6,
+   "problems": 0,
+   "at": 1796377282
   }
  ],
  "runs": [
