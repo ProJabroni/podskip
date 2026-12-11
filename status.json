@@ -1,16 +1,15 @@
 {
  "state": "running",
  "started": 1797031827,
- "current": null,
+ "current": "c3ca6dbcc8726943",
  "done": 0,
  "queue": 2,
  "error": null,
- "at": 1797031829,
+ "at": 1797031830,
  "finished": 1796968494,
- "stage": null,
+ "stage": "downloading",
  "progress": null,
  "queue_ids": [
-  "c3ca6dbcc8726943",
   "759d0cf7d2f9044b"
  ],
  "log": [
@@ -515,10 +514,10 @@
    "left": 0
   }
  ],
- "stage_at": 1796968488,
- "ep_started": 1796968463,
- "got": 10586257,
- "total": 10586257,
- "audio": 659,
- "speed": 30.0
+ "stage_at": 1797031830,
+ "ep_started": 1797031830,
+ "got": 0,
+ "total": 0,
+ "audio": 5989,
+ "speed": null
 }
