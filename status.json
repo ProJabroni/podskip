@@ -5,19 +5,12 @@
  "done": 1,
  "queue": 1,
  "error": null,
- "at": 1797032069,
+ "at": 1797032071,
  "finished": 1796968494,
- "stage": "downloading",
- "progress": null,
+ "stage": "transcribing",
+ "progress": 0.0,
  "queue_ids": [],
  "log": [
-  {
-   "ev": "finish",
-   "done": 0,
-   "failed": 0,
-   "left": 0,
-   "at": 1796649985
-  },
   {
    "ev": "start",
    "why": "schedule",
@@ -442,6 +435,13 @@
    "sec": 485,
    "det": "gemini",
    "at": 1797032067
+  },
+  {
+   "ev": "downloaded",
+   "id": "759d0cf7d2f9044b",
+   "mb": 9.2,
+   "took": 1,
+   "at": 1797032071
   }
  ],
  "runs": [
@@ -516,10 +516,10 @@
    "left": 0
   }
  ],
- "stage_at": 1797032069,
+ "stage_at": 1797032071,
  "ep_started": 1797032069,
- "got": 0,
- "total": 0,
+ "got": 9171054,
+ "total": 9171054,
  "audio": 570,
  "speed": null
 }
