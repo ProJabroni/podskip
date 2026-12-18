@@ -1,0 +1,517 @@
+{
+ "state": "idle",
+ "started": 1797615834,
+ "current": null,
+ "done": 2,
+ "queue": 0,
+ "error": null,
+ "at": 1797616366,
+ "finished": 1797616366,
+ "stage": null,
+ "progress": null,
+ "queue_ids": [],
+ "log": [
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1797400646
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 3,
+   "problems": 0,
+   "at": 1797400649
+  },
+  {
+   "ev": "downloaded",
+   "id": "c696233405c3a367",
+   "mb": 34.2,
+   "took": 3,
+   "at": 1797400654
+  },
+  {
+   "ev": "transcribed",
+   "id": "c696233405c3a367",
+   "dur": 1703,
+   "took": 118,
+   "lines": 231,
+   "at": 1797400772
+  },
+  {
+   "ev": "ads",
+   "id": "c696233405c3a367",
+   "n": 3,
+   "sec": 179,
+   "det": "gemini",
+   "at": 1797400780
+  },
+  {
+   "ev": "downloaded",
+   "id": "4f62c9fce748966a",
+   "mb": 92.3,
+   "took": 4,
+   "at": 1797400786
+  },
+  {
+   "ev": "transcribed",
+   "id": "4f62c9fce748966a",
+   "dur": 4609,
+   "took": 257,
+   "lines": 621,
+   "at": 1797401044
+  },
+  {
+   "ev": "ads",
+   "id": "4f62c9fce748966a",
+   "n": 3,
+   "sec": 192,
+   "det": "gemini",
+   "at": 1797401052
+  },
+  {
+   "ev": "downloaded",
+   "id": "922d9c43127da74c",
+   "mb": 10.5,
+   "took": 1,
+   "at": 1797401056
+  },
+  {
+   "ev": "transcribed",
+   "id": "922d9c43127da74c",
+   "dur": 652,
+   "took": 38,
+   "lines": 89,
+   "at": 1797401094
+  },
+  {
+   "ev": "ads",
+   "id": "922d9c43127da74c",
+   "n": 4,
+   "sec": 127,
+   "det": "gemini",
+   "at": 1797401122
+  },
+  {
+   "ev": "finish",
+   "done": 3,
+   "failed": 0,
+   "left": 0,
+   "at": 1797401123
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1797441322
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 2,
+   "problems": 0,
+   "at": 1797441325
+  },
+  {
+   "ev": "downloaded",
+   "id": "b1dfc6d7eba7f8b2",
+   "mb": 118.3,
+   "took": 3,
+   "at": 1797441334
+  },
+  {
+   "ev": "transcribed",
+   "id": "b1dfc6d7eba7f8b2",
+   "dur": 5912,
+   "took": 240,
+   "lines": 1001,
+   "at": 1797441574
+  },
+  {
+   "ev": "ads",
+   "id": "b1dfc6d7eba7f8b2",
+   "n": 6,
+   "sec": 305,
+   "det": "keywords",
+   "at": 1797442235
+  },
+  {
+   "ev": "downloaded",
+   "id": "f65774ac407aaa84",
+   "mb": 8.7,
+   "took": 1,
+   "at": 1797442239
+  },
+  {
+   "ev": "transcribed",
+   "id": "f65774ac407aaa84",
+   "dur": 544,
+   "took": 17,
+   "lines": 72,
+   "at": 1797442256
+  },
+  {
+   "ev": "ads",
+   "id": "f65774ac407aaa84",
+   "n": 0,
+   "sec": 0,
+   "det": "gemini",
+   "at": 1797442268
+  },
+  {
+   "ev": "finish",
+   "done": 2,
+   "failed": 0,
+   "left": 0,
+   "at": 1797442270
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1797465914
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 2,
+   "problems": 0,
+   "at": 1797465916
+  },
+  {
+   "ev": "downloaded",
+   "id": "e70b92e17451da65",
+   "mb": 33.5,
+   "took": 3,
+   "at": 1797465922
+  },
+  {
+   "ev": "transcribed",
+   "id": "e70b92e17451da65",
+   "dur": 1669,
+   "took": 101,
+   "lines": 239,
+   "at": 1797466023
+  },
+  {
+   "ev": "ads",
+   "id": "e70b92e17451da65",
+   "n": 4,
+   "sec": 294,
+   "det": "gemini",
+   "at": 1797466028
+  },
+  {
+   "ev": "downloaded",
+   "id": "251c2cec6e88b23e",
+   "mb": 54.8,
+   "took": 4,
+   "at": 1797466036
+  },
+  {
+   "ev": "transcribed",
+   "id": "251c2cec6e88b23e",
+   "dur": 2721,
+   "took": 130,
+   "lines": 409,
+   "at": 1797466166
+  },
+  {
+   "ev": "ads",
+   "id": "251c2cec6e88b23e",
+   "n": 8,
+   "sec": 502,
+   "det": "gemini",
+   "at": 1797466171
+  },
+  {
+   "ev": "finish",
+   "done": 2,
+   "failed": 0,
+   "left": 0,
+   "at": 1797466172
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1797486772
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 0,
+   "problems": 0,
+   "at": 1797486773
+  },
+  {
+   "ev": "finish",
+   "done": 0,
+   "failed": 0,
+   "left": 0,
+   "at": 1797486775
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1797512740
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 0,
+   "problems": 0,
+   "at": 1797512743
+  },
+  {
+   "ev": "finish",
+   "done": 0,
+   "failed": 0,
+   "left": 0,
+   "at": 1797512745
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1797536718
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 1,
+   "problems": 0,
+   "at": 1797536720
+  },
+  {
+   "ev": "downloaded",
+   "id": "49053c2e4948f5cf",
+   "mb": 11.7,
+   "took": 1,
+   "at": 1797536723
+  },
+  {
+   "ev": "transcribed",
+   "id": "49053c2e4948f5cf",
+   "dur": 726,
+   "took": 44,
+   "lines": 108,
+   "at": 1797536767
+  },
+  {
+   "ev": "ads",
+   "id": "49053c2e4948f5cf",
+   "n": 3,
+   "sec": 181,
+   "det": "gemini",
+   "at": 1797536776
+  },
+  {
+   "ev": "finish",
+   "done": 1,
+   "failed": 0,
+   "left": 0,
+   "at": 1797536777
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1797554175
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 1,
+   "problems": 0,
+   "at": 1797554177
+  },
+  {
+   "ev": "downloaded",
+   "id": "faa5d7171d74a72e",
+   "mb": 40.4,
+   "took": 1,
+   "at": 1797554181
+  },
+  {
+   "ev": "transcribed",
+   "id": "faa5d7171d74a72e",
+   "dur": 2012,
+   "took": 80,
+   "lines": 287,
+   "at": 1797554262
+  },
+  {
+   "ev": "ads",
+   "id": "faa5d7171d74a72e",
+   "n": 4,
+   "sec": 204,
+   "det": "gemini",
+   "at": 1797554266
+  },
+  {
+   "ev": "finish",
+   "done": 1,
+   "failed": 0,
+   "left": 0,
+   "at": 1797554267
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1797586608
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 0,
+   "problems": 0,
+   "at": 1797586609
+  },
+  {
+   "ev": "finish",
+   "done": 0,
+   "failed": 0,
+   "left": 0,
+   "at": 1797586611
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1797615834
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 2,
+   "problems": 0,
+   "at": 1797615838
+  },
+  {
+   "ev": "downloaded",
+   "id": "77c077ad1d035040",
+   "mb": 124.2,
+   "took": 6,
+   "at": 1797615847
+  },
+  {
+   "ev": "transcribed",
+   "id": "77c077ad1d035040",
+   "dur": 6209,
+   "took": 424,
+   "lines": 1073,
+   "at": 1797616272
+  },
+  {
+   "ev": "ads",
+   "id": "77c077ad1d035040",
+   "n": 13,
+   "sec": 647,
+   "det": "gemini",
+   "at": 1797616301
+  },
+  {
+   "ev": "downloaded",
+   "id": "0613ca3496f92487",
+   "mb": 8.8,
+   "took": 1,
+   "at": 1797616304
+  },
+  {
+   "ev": "transcribed",
+   "id": "0613ca3496f92487",
+   "dur": 546,
+   "took": 29,
+   "lines": 75,
+   "at": 1797616333
+  },
+  {
+   "ev": "ads",
+   "id": "0613ca3496f92487",
+   "n": 0,
+   "sec": 0,
+   "det": "gemini",
+   "at": 1797616364
+  },
+  {
+   "ev": "finish",
+   "done": 2,
+   "failed": 0,
+   "left": 0,
+   "at": 1797616366
+  }
+ ],
+ "runs": [
+  {
+   "started": 1797336039,
+   "finished": 1797336463,
+   "done": 3,
+   "failed": 0,
+   "left": 0
+  },
+  {
+   "started": 1797400646,
+   "finished": 1797401123,
+   "done": 3,
+   "failed": 0,
+   "left": 0
+  },
+  {
+   "started": 1797441322,
+   "finished": 1797442270,
+   "done": 2,
+   "failed": 0,
+   "left": 0
+  },
+  {
+   "started": 1797465914,
+   "finished": 1797466172,
+   "done": 2,
+   "failed": 0,
+   "left": 0
+  },
+  {
+   "started": 1797486772,
+   "finished": 1797486775,
+   "done": 0,
+   "failed": 0,
+   "left": 0
+  },
+  {
+   "started": 1797512740,
+   "finished": 1797512745,
+   "done": 0,
+   "failed": 0,
+   "left": 0
+  },
+  {
+   "started": 1797536718,
+   "finished": 1797536777,
+   "done": 1,
+   "failed": 0,
+   "left": 0
+  },
+  {
+   "started": 1797554175,
+   "finished": 1797554267,
+   "done": 1,
+   "failed": 0,
+   "left": 0
+  },
+  {
+   "started": 1797586608,
+   "finished": 1797586611,
+   "done": 0,
+   "failed": 0,
+   "left": 0
+  },
+  {
+   "started": 1797615834,
+   "finished": 1797616366,
+   "done": 2,
+   "failed": 0,
+   "left": 0
+  }
+ ],
+ "stage_at": 1797616333,
+ "ep_started": 1797616302,
+ "got": 8781516,
+ "total": 8781516,
+ "audio": 546,
+ "speed": 18.7
+}
