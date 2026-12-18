@@ -5,20 +5,12 @@
  "done": 0,
  "queue": 1,
  "error": null,
- "at": 1797631175,
+ "at": 1797631200,
  "finished": 1797616366,
- "stage": "transcribing",
- "progress": 0.0,
+ "stage": "finding ads",
+ "progress": null,
  "queue_ids": [],
  "log": [
-  {
-   "ev": "transcribed",
-   "id": "c696233405c3a367",
-   "dur": 1703,
-   "took": 118,
-   "lines": 231,
-   "at": 1797400772
-  },
   {
    "ev": "ads",
    "id": "c696233405c3a367",
@@ -434,6 +426,14 @@
    "mb": 8.4,
    "took": 2,
    "at": 1797631175
+  },
+  {
+   "ev": "transcribed",
+   "id": "2f2f30323e428205",
+   "dur": 412,
+   "took": 25,
+   "lines": 59,
+   "at": 1797631200
   }
  ],
  "runs": [
@@ -508,10 +508,10 @@
    "left": 0
   }
  ],
- "stage_at": 1797631175,
+ "stage_at": 1797631200,
  "ep_started": 1797631172,
  "got": 8360514,
  "total": 8360514,
- "audio": 502,
- "speed": null
+ "audio": 412,
+ "speed": 16.5
 }
