@@ -1,23 +1,16 @@
 {
- "state": "running",
+ "state": "idle",
  "started": 1797631169,
  "current": null,
  "done": 1,
  "queue": 0,
  "error": null,
- "at": 1797631207,
- "finished": 1797616366,
+ "at": 1797631208,
+ "finished": 1797631208,
  "stage": null,
  "progress": null,
  "queue_ids": [],
  "log": [
-  {
-   "ev": "downloaded",
-   "id": "4f62c9fce748966a",
-   "mb": 92.3,
-   "took": 4,
-   "at": 1797400786
-  },
   {
    "ev": "transcribed",
    "id": "4f62c9fce748966a",
@@ -434,16 +427,16 @@
    "sec": 72,
    "det": "gemini",
    "at": 1797631207
+  },
+  {
+   "ev": "finish",
+   "done": 1,
+   "failed": 0,
+   "left": 0,
+   "at": 1797631208
   }
  ],
  "runs": [
-  {
-   "started": 1797336039,
-   "finished": 1797336463,
-   "done": 3,
-   "failed": 0,
-   "left": 0
-  },
   {
    "started": 1797400646,
    "finished": 1797401123,
@@ -504,6 +497,13 @@
    "started": 1797615834,
    "finished": 1797616366,
    "done": 2,
+   "failed": 0,
+   "left": 0
+  },
+  {
+   "started": 1797631169,
+   "finished": 1797631208,
+   "done": 1,
    "failed": 0,
    "left": 0
   }
