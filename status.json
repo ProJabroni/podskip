@@ -1,24 +1,16 @@
 {
  "state": "running",
  "started": 1797657202,
- "current": "0613ca3496f92487",
- "done": 0,
- "queue": 1,
+ "current": null,
+ "done": 1,
+ "queue": 0,
  "error": null,
- "at": 1797657230,
+ "at": 1797657234,
  "finished": 1797631208,
- "stage": "finding ads",
+ "stage": null,
  "progress": null,
  "queue_ids": [],
  "log": [
-  {
-   "ev": "ads",
-   "id": "922d9c43127da74c",
-   "n": 4,
-   "sec": 127,
-   "det": "gemini",
-   "at": 1797401122
-  },
   {
    "ev": "finish",
    "done": 3,
@@ -430,6 +422,14 @@
    "took": 22,
    "lines": 96,
    "at": 1797657230
+  },
+  {
+   "ev": "ads",
+   "id": "0613ca3496f92487",
+   "n": 3,
+   "sec": 89,
+   "det": "gemini",
+   "at": 1797657234
   }
  ],
  "runs": [
