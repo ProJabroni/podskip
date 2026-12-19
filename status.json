@@ -1,23 +1,16 @@
 {
- "state": "running",
+ "state": "idle",
  "started": 1797657202,
  "current": null,
  "done": 1,
  "queue": 0,
  "error": null,
- "at": 1797657234,
- "finished": 1797631208,
+ "at": 1797657236,
+ "finished": 1797657236,
  "stage": null,
  "progress": null,
  "queue_ids": [],
  "log": [
-  {
-   "ev": "finish",
-   "done": 3,
-   "failed": 0,
-   "left": 0,
-   "at": 1797401123
-  },
   {
    "ev": "start",
    "why": "schedule",
@@ -430,16 +423,16 @@
    "sec": 89,
    "det": "gemini",
    "at": 1797657234
+  },
+  {
+   "ev": "finish",
+   "done": 1,
+   "failed": 0,
+   "left": 0,
+   "at": 1797657236
   }
  ],
  "runs": [
-  {
-   "started": 1797400646,
-   "finished": 1797401123,
-   "done": 3,
-   "failed": 0,
-   "left": 0
-  },
   {
    "started": 1797441322,
    "finished": 1797442270,
@@ -499,6 +492,13 @@
   {
    "started": 1797631169,
    "finished": 1797631208,
+   "done": 1,
+   "failed": 0,
+   "left": 0
+  },
+  {
+   "started": 1797657202,
+   "finished": 1797657236,
    "done": 1,
    "failed": 0,
    "left": 0
