@@ -5,10 +5,10 @@
  "done": 0,
  "queue": 1,
  "error": null,
- "at": 1798075852,
+ "at": 1798075882,
  "finished": 1798052542,
  "stage": "transcribing",
- "progress": 0.678,
+ "progress": 0.946,
  "queue_ids": [],
  "log": [
   {
@@ -509,5 +509,5 @@
  "got": 77978614,
  "total": 77978614,
  "audio": 3824,
- "speed": 28.4
+ "speed": 29.7
 }
