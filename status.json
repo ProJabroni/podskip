@@ -1,28 +1,16 @@
 {
- "state": "idle",
- "started": 1798161625,
+ "state": "running",
+ "started": 1798194793,
  "current": null,
  "done": 0,
  "queue": 0,
  "error": null,
- "at": 1798161630,
+ "at": 1798194795,
  "finished": 1798161630,
  "stage": null,
  "progress": null,
  "queue_ids": [],
  "log": [
-  {
-   "ev": "start",
-   "why": "schedule",
-   "at": 1797899778
-  },
-  {
-   "ev": "feeds",
-   "shows": 7,
-   "queue": 3,
-   "problems": 0,
-   "at": 1797899781
-  },
   {
    "ev": "downloaded",
    "id": "a2293714cdbe8878",
@@ -430,6 +418,18 @@
    "failed": 0,
    "left": 0,
    "at": 1798161630
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1798194793
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 0,
+   "problems": 0,
+   "at": 1798194795
   }
  ],
  "runs": [
