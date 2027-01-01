@@ -1,0 +1,497 @@
+{
+ "state": "idle",
+ "started": 1798786530,
+ "current": null,
+ "done": 0,
+ "queue": 0,
+ "error": null,
+ "at": 1798786535,
+ "finished": 1798786535,
+ "stage": null,
+ "progress": null,
+ "queue_ids": [],
+ "log": [
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1798400846
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 2,
+   "problems": 0,
+   "at": 1798400848
+  },
+  {
+   "ev": "downloaded",
+   "id": "1b6cc4362ff733da",
+   "mb": 136.3,
+   "took": 2,
+   "at": 1798400853
+  },
+  {
+   "ev": "transcribed",
+   "id": "1b6cc4362ff733da",
+   "dur": 6801,
+   "took": 349,
+   "lines": 1014,
+   "at": 1798401202
+  },
+  {
+   "ev": "ads",
+   "id": "1b6cc4362ff733da",
+   "n": 3,
+   "sec": 359,
+   "det": "gemini",
+   "at": 1798401207
+  },
+  {
+   "ev": "downloaded",
+   "id": "e1372dbb1eb863e2",
+   "mb": 68.2,
+   "took": 2,
+   "at": 1798401211
+  },
+  {
+   "ev": "transcribed",
+   "id": "e1372dbb1eb863e2",
+   "dur": 4262,
+   "took": 207,
+   "lines": 566,
+   "at": 1798401418
+  },
+  {
+   "ev": "ads",
+   "id": "e1372dbb1eb863e2",
+   "n": 3,
+   "sec": 75,
+   "det": "gemini",
+   "at": 1798401423
+  },
+  {
+   "ev": "finish",
+   "done": 2,
+   "failed": 0,
+   "left": 0,
+   "at": 1798401425
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1798419970
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 1,
+   "problems": 0,
+   "at": 1798419971
+  },
+  {
+   "ev": "downloaded",
+   "id": "0757a1364ff6924b",
+   "mb": 137.4,
+   "took": 4,
+   "at": 1798419979
+  },
+  {
+   "ev": "transcribed",
+   "id": "0757a1364ff6924b",
+   "dur": 6866,
+   "took": 420,
+   "lines": 979,
+   "at": 1798420399
+  },
+  {
+   "ev": "ads",
+   "id": "0757a1364ff6924b",
+   "n": 7,
+   "sec": 345,
+   "det": "gemini",
+   "at": 1798420429
+  },
+  {
+   "ev": "finish",
+   "done": 1,
+   "failed": 0,
+   "left": 0,
+   "at": 1798420431
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1798457425
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 0,
+   "problems": 0,
+   "at": 1798457428
+  },
+  {
+   "ev": "finish",
+   "done": 0,
+   "failed": 0,
+   "left": 0,
+   "at": 1798457429
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1798496950
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 2,
+   "problems": 0,
+   "at": 1798496952
+  },
+  {
+   "ev": "downloaded",
+   "id": "4ddb4d7fedbeda19",
+   "mb": 12.7,
+   "took": 1,
+   "at": 1798496956
+  },
+  {
+   "ev": "transcribed",
+   "id": "4ddb4d7fedbeda19",
+   "dur": 632,
+   "took": 26,
+   "lines": 80,
+   "at": 1798496982
+  },
+  {
+   "ev": "ads",
+   "id": "4ddb4d7fedbeda19",
+   "n": 1,
+   "sec": 72,
+   "det": "gemini",
+   "at": 1798497027
+  },
+  {
+   "ev": "downloaded",
+   "id": "2070ab62969fe6f7",
+   "mb": 273.9,
+   "took": 3,
+   "at": 1798497035
+  },
+  {
+   "ev": "transcribed",
+   "id": "2070ab62969fe6f7",
+   "dur": 13695,
+   "took": 518,
+   "lines": 2365,
+   "at": 1798497553
+  },
+  {
+   "ev": "ads",
+   "id": "2070ab62969fe6f7",
+   "n": 3,
+   "sec": 102,
+   "det": "gemini",
+   "at": 1798497558
+  },
+  {
+   "ev": "finish",
+   "done": 2,
+   "failed": 0,
+   "left": 0,
+   "at": 1798497560
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1798528052
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 0,
+   "problems": 0,
+   "at": 1798528053
+  },
+  {
+   "ev": "finish",
+   "done": 0,
+   "failed": 0,
+   "left": 0,
+   "at": 1798528055
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1798564626
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 0,
+   "problems": 0,
+   "at": 1798564628
+  },
+  {
+   "ev": "finish",
+   "done": 0,
+   "failed": 0,
+   "left": 0,
+   "at": 1798564630
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1798587534
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 0,
+   "problems": 0,
+   "at": 1798587536
+  },
+  {
+   "ev": "finish",
+   "done": 0,
+   "failed": 0,
+   "left": 0,
+   "at": 1798587538
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1798612048
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 0,
+   "problems": 0,
+   "at": 1798612050
+  },
+  {
+   "ev": "finish",
+   "done": 0,
+   "failed": 0,
+   "left": 0,
+   "at": 1798612051
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1798660966
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 0,
+   "problems": 0,
+   "at": 1798660968
+  },
+  {
+   "ev": "finish",
+   "done": 0,
+   "failed": 0,
+   "left": 0,
+   "at": 1798660970
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1798674063
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 0,
+   "problems": 0,
+   "at": 1798674065
+  },
+  {
+   "ev": "finish",
+   "done": 0,
+   "failed": 0,
+   "left": 0,
+   "at": 1798674067
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1798698129
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 1,
+   "problems": 0,
+   "at": 1798698131
+  },
+  {
+   "ev": "downloaded",
+   "id": "b3edb29d68c80640",
+   "mb": 70.1,
+   "took": 3,
+   "at": 1798698137
+  },
+  {
+   "ev": "transcribed",
+   "id": "b3edb29d68c80640",
+   "dur": 3502,
+   "took": 205,
+   "lines": 517,
+   "at": 1798698342
+  },
+  {
+   "ev": "ads",
+   "id": "b3edb29d68c80640",
+   "n": 6,
+   "sec": 284,
+   "det": "gemini",
+   "at": 1798698347
+  },
+  {
+   "ev": "finish",
+   "done": 1,
+   "failed": 0,
+   "left": 0,
+   "at": 1798698349
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1798737153
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 0,
+   "problems": 0,
+   "at": 1798737155
+  },
+  {
+   "ev": "finish",
+   "done": 0,
+   "failed": 0,
+   "left": 0,
+   "at": 1798737156
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1798760259
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 0,
+   "problems": 0,
+   "at": 1798760261
+  },
+  {
+   "ev": "finish",
+   "done": 0,
+   "failed": 0,
+   "left": 0,
+   "at": 1798760262
+  },
+  {
+   "ev": "start",
+   "why": "schedule",
+   "at": 1798786530
+  },
+  {
+   "ev": "feeds",
+   "shows": 7,
+   "queue": 0,
+   "problems": 0,
+   "at": 1798786533
+  },
+  {
+   "ev": "finish",
+   "done": 0,
+   "failed": 0,
+   "left": 0,
+   "at": 1798786535
+  }
+ ],
+ "runs": [
+  {
+   "started": 1798528052,
+   "finished": 1798528055,
+   "done": 0,
+   "failed": 0,
+   "left": 0
+  },
+  {
+   "started": 1798564626,
+   "finished": 1798564630,
+   "done": 0,
+   "failed": 0,
+   "left": 0
+  },
+  {
+   "started": 1798587534,
+   "finished": 1798587538,
+   "done": 0,
+   "failed": 0,
+   "left": 0
+  },
+  {
+   "started": 1798612048,
+   "finished": 1798612051,
+   "done": 0,
+   "failed": 0,
+   "left": 0
+  },
+  {
+   "started": 1798660966,
+   "finished": 1798660970,
+   "done": 0,
+   "failed": 0,
+   "left": 0
+  },
+  {
+   "started": 1798674063,
+   "finished": 1798674067,
+   "done": 0,
+   "failed": 0,
+   "left": 0
+  },
+  {
+   "started": 1798698129,
+   "finished": 1798698349,
+   "done": 1,
+   "failed": 0,
+   "left": 0
+  },
+  {
+   "started": 1798737153,
+   "finished": 1798737156,
+   "done": 0,
+   "failed": 0,
+   "left": 0
+  },
+  {
+   "started": 1798760259,
+   "finished": 1798760262,
+   "done": 0,
+   "failed": 0,
+   "left": 0
+  },
+  {
+   "started": 1798786530,
+   "finished": 1798786535,
+   "done": 0,
+   "failed": 0,
+   "left": 0
+  }
+ ],
+ "stage_at": 1798698342,
+ "ep_started": 1798698132,
+ "got": 70080525,
+ "total": 70080525,
+ "audio": 3502,
+ "speed": 17.1
+}
